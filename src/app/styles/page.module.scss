@@ -21,30 +21,23 @@
   display: flex;
   min-height: 100vh;
   width: 100%;
-  max-width: 800px;
+  // max-width: 800px;
   flex-direction: column;
   align-items: flex-start;
   justify-content: space-between;
   background-color: var(--foreground);
-  padding: 120px 60px;
+  // padding: 120px 60px;
 }
 
 .intro {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
+  justify-content: center;
+  align-items:center;
 }
 
 .intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
+  width: 100%;
 }
 
 .intro p {
@@ -123,9 +116,9 @@ a.secondary {
 }
 
 @media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
-  }
+  // .logo {
+  //   // filter: invert();
+  // }
 
   .page {
     --background: #000;
